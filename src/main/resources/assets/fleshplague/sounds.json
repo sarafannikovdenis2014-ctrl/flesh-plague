@@ -1,0 +1,212 @@
+{
+  "beetle_tick": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/spider/say2",
+        "volume": 0.6,
+        "pitch": 1.8
+      }
+    ]
+  },
+  "beetle_squeak": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/bat/takeoff",
+        "volume": 0.7,
+        "pitch": 2.0
+      }
+    ]
+  },
+  "beetle_crunch": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/zombie/wood1",
+        "volume": 1.0,
+        "pitch": 0.7
+      }
+    ]
+  },
+  "infected_moan": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/zombie/say",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "enhanced_topot": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/irongolem/walk",
+        "volume": 1.2,
+        "pitch": 0.6
+      }
+    ]
+  },
+  "enhanced_roar": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/zombie/scream1",
+        "volume": 1.5,
+        "pitch": 0.6
+      }
+    ]
+  },
+  "bombardier_hum": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/bat/loop",
+        "volume": 0.8,
+        "pitch": 0.5
+      }
+    ]
+  },
+  "bombardier_spit": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/blaze/breath",
+        "volume": 1.0,
+        "pitch": 1.4
+      }
+    ]
+  },
+  "bomb_swistle": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "random/fuse",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "builder_chitin": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/irongolem/throw",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "queen_rumble": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/enderdragon/growl",
+        "volume": 1.2,
+        "pitch": 0.5
+      }
+    ]
+  },
+  "queen_heartbeat": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/wither/idle",
+        "volume": 1.0,
+        "pitch": 0.4
+      }
+    ]
+  },
+  "devourer_screech": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/spider/say",
+        "volume": 1.2,
+        "pitch": 0.4
+      }
+    ]
+  },
+  "colossus_wail": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/wither/spawn",
+        "volume": 2.0,
+        "pitch": 0.5
+      }
+    ]
+  },
+  "colossus_siren": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/wither/spawn",
+        "volume": 3.0,
+        "pitch": 0.7
+      }
+    ]
+  },
+  "titan_stomp": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/wither/breakblock",
+        "volume": 2.0,
+        "pitch": 0.5
+      }
+    ]
+  },
+  "titan_roar": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/wither/idle",
+        "volume": 3.0,
+        "pitch": 0.35
+      }
+    ]
+  },
+  "blob_roar": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/enderdragon/growl",
+        "volume": 3.0,
+        "pitch": 0.3
+      }
+    ]
+  },
+  "blob_squish": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/slime/big",
+        "volume": 1.5,
+        "pitch": 0.4
+      }
+    ]
+  },
+  "mouth_chomp": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "mob/zombie/attack",
+        "volume": 1.0,
+        "pitch": 0.9
+      }
+    ]
+  },
+  "acid_fizz": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "random/fizz",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  }
+}
